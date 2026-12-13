@@ -13,19 +13,19 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === "hero-nature");
   const highlights = [
     {
-      title: "Kepemimpinan & Kerja Tim",
+      id: "6", title: "Kepemimpinan & Kerja Tim",
       desc: "Program Outdoor Leadership yang mengasah jiwa kepemimpinan dan kolaborasi melalui tantangan di alam terbuka.",
       icon: Users,
-      image: "gallery-2"
+      image: "outdoor-training"
     },
     {
-      title: "Penanaman 1000 Pohon",
+      id: "5", title: "Penanaman 1000 Pohon",
       desc: "Inisiatif restorasi skala besar melalui kolaborasi strategis dengan berbagai organisasi dan instansi pemerintah.",
       icon: Trees,
       image: "hero-nature"
     },
     {
-      title: "Pengelolaan Lingkungan",
+      id: "3", title: "Pengelolaan Lingkungan",
       desc: "Pelatihan praktik langsung untuk pengelolaan limbah dan standar lingkungan yang berkelanjutan.",
       icon: ClipboardCheck,
       image: "gallery-1"
@@ -38,7 +38,7 @@ export default function Home() {
       
       <main className="flex-grow">
         {/* Hero Section */}
-        <section className="relative h-[90vh] flex items-center justify-center overflow-hidden">
+        <section className="relative min-h-[520px] md:min-h-[650px] py-16 flex items-center justify-center overflow-hidden">
           <Image
             src={heroImage?.imageUrl || ""}
             alt="Hero Background"
@@ -47,52 +47,25 @@ export default function Home() {
             priority
             data-ai-hint={heroImage?.imageHint}
           />
-          <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-black/60" />
           <div className="relative z-10 max-w-4xl px-4 text-center text-white animate-in slide-in-from-bottom-10 duration-700 delay-200 fill-mode-both">
-            <h1 className="font-headline text-5xl md:text-7xl font-bold mb-6 drop-shadow-lg leading-tight">
-              Mengubah Hidup Melalui <span className="text-accent">Alam</span>
+            <h1 className="font-headline text-3xl sm:text-5xl md:text-6xl font-bold mb-6 drop-shadow-lg leading-tight">
+              Outbound dan Pelatihan Berbasis Alam untuk <span className="text-accent">Sekolah & Instansi di Aceh</span>
             </h1>
-            <div className="text-xl md:text-2xl mb-10 font-light max-w-2xl mx-auto text-white/90 flex flex-wrap justify-center items-center gap-2">
-              <span>Bergabunglah dengan</span>
-              <BrandName size="md" className="inline-flex" />
-              <span>untuk pembelajaran eksperiensial, aksi lingkungan, dan pengembangan kepemimpinan di jantung Aceh.</span>
-            </div>
+            <p className="text-base md:text-xl mb-8 max-w-2xl mx-auto text-white">Mengubah hidup melalui alam. Rancang kegiatan pengembangan karakter, kerja sama tim, dan pendidikan lingkungan sesuai kebutuhan peserta.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 hover:scale-105 transition-all rounded-full px-10 h-14 text-lg">
-                <Link href="/programs">Jelajahi Program</Link>
+                <Link href="/programs?category=education">Lihat Paket Sekolah</Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm text-white border-white/50 hover:bg-white/20 hover:scale-105 transition-all rounded-full px-10 h-14 text-lg">
-                <Link href="/booking">Pesan Sesi</Link>
-              </Button>
-            </div>
-          </div>
-        </section>
-
-        {/* Experience / Track Record Summary */}
-        <section className="py-20 bg-primary/5">
-          <div className="max-w-7xl mx-auto px-4 text-center">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-bold mb-6">
-              <Briefcase className="h-4 w-4" />
-              Berpengalaman Sejak 2006
-            </div>
-            <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-8">Dipercaya Oleh Berbagai Instansi</h2>
-            <div className="flex flex-wrap justify-center gap-8 md:gap-16 opacity-70">
-              <div className="font-bold text-xl text-muted-foreground italic">LEMHANAS RI</div>
-              <div className="font-bold text-xl text-muted-foreground italic">BRR NAD-Nias</div>
-              <div className="font-bold text-xl text-muted-foreground italic">Rumah Zakat</div>
-              <div className="font-bold text-xl text-muted-foreground italic">LPP-RRI</div>
-              <div className="font-bold text-xl text-muted-foreground italic">IBU Foundation</div>
-            </div>
-            <div className="mt-12">
-              <Button asChild variant="outline" className="rounded-full border-primary text-primary hover:bg-primary hover:text-white">
-                <Link href="/profile#track-record">Lihat Rekam Jejak Lengkap</Link>
+                <Link href="/booking">Minta Penawaran</Link>
               </Button>
             </div>
           </div>
         </section>
 
         {/* Why Us Section */}
-        <section className="py-32 bg-background">
+        <section className="py-12 md:py-24 bg-background">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-20 animate-in fade-in duration-700">
               <div className="flex flex-row items-center justify-center gap-3 mb-6 flex-wrap">
@@ -108,9 +81,9 @@ export default function Home() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-16">
               {[
-                { icon: Award, title: "Sertifikasi & Kualitas", desc: "Materi pelatihan yang disusun secara profesional sesuai standar pengelolaan lingkungan terkini." },
+                { icon: Award, title: "Pembelajaran Praktis", desc: "Rencana materi dan aktivitas disesuaikan dengan tujuan kegiatan." },
                 { icon: Trees, title: "Ekosistem Beragam", desc: "Beroperasi di situs alam terbaik Aceh, mulai dari pesisir hingga pegunungan." },
-                { icon: Droplets, title: "Dampak Nyata", desc: "Bekerja sama dengan DLHK untuk menjamin keberlanjutan dampak lingkungan dari setiap program." }
+                { icon: Droplets, title: "Dampak Nyata", desc: "Program lingkungan dirancang berdasarkan kebutuhan lokasi dan peserta." }
               ].map((item, i) => (
                 <div key={i} className="text-center group p-6 rounded-3xl hover:bg-secondary/20 transition-all duration-300">
                   <div className="w-20 h-20 bg-primary/10 rounded-[2rem] flex items-center justify-center mx-auto mb-8 group-hover:scale-110 group-hover:bg-primary/20 transition-all duration-500">
@@ -125,7 +98,7 @@ export default function Home() {
         </section>
 
         {/* Highlights Section */}
-        <section className="py-32 bg-secondary/20 relative overflow-hidden">
+        <section className="py-12 md:py-24 bg-secondary/20 relative overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
               <div className="max-w-xl">
@@ -161,7 +134,7 @@ export default function Home() {
                       <h3 className="text-2xl font-bold mb-4 font-headline mt-4">{item.title}</h3>
                       <p className="text-muted-foreground mb-8 line-clamp-3 leading-relaxed text-lg">{item.desc}</p>
                       <Button asChild variant="outline" className="w-full rounded-2xl border-primary text-primary hover:bg-primary hover:text-white h-12 text-lg font-bold">
-                        <Link href={`/programs`}>Pelajari Lebih Lanjut</Link>
+                        <Link href={`/programs/${item.id}`}>Lihat Detail Program</Link>
                       </Button>
                     </CardContent>
                   </Card>
@@ -171,29 +144,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Stats Section */}
-        <section className="py-24 bg-primary text-primary-foreground">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
-              {[
-                { label: "Pohon Ditanam", value: "5.000+" },
-                { label: "Program Terlaksana", value: "150+" },
-                { label: "Jiwa Terdampak", value: "12.000+" },
-                { label: "Mitra Instansi", value: "45+" }
-              ].map((stat, i) => (
-                <div key={i} className="hover:scale-110 transition-transform duration-300">
-                  <div className="text-5xl md:text-6xl font-bold mb-3 font-headline">{stat.value}</div>
-                  <div className="text-primary-foreground/70 uppercase tracking-widest text-sm font-bold">{stat.label}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* CTA Section */}
-        <section className="py-32 relative overflow-hidden bg-background">
+        <section className="py-12 md:py-20 bg-primary/5 px-4"><div className="max-w-4xl mx-auto text-center"><h2 className="text-3xl font-bold text-primary mb-4">Rencanakan Kegiatan dalam 3 Langkah</h2><div className="grid md:grid-cols-3 gap-4 my-8">{["Pilih program sesuai tujuan","Diskusikan peserta, biaya dan keselamatan","Sepakati proposal dan jadwal"].map((step,i)=><div key={step} className="bg-white rounded-2xl p-6"><p className="font-bold text-primary mb-2">0{i+1}</p>{step}</div>)}</div><Link className="underline text-primary" href="/profile#track-record">Lihat pengalaman tim</Link></div></section>{/* CTA Section */}
+        <section className="py-12 md:py-24 relative overflow-hidden bg-background">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div className="bg-accent rounded-[4rem] p-16 md:p-24 text-center shadow-3xl overflow-hidden relative group">
+            <div className="bg-accent rounded-[4rem] p-6 md:p-16 text-center shadow-3xl overflow-hidden relative group">
               <div className="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 bg-white/20 rounded-full blur-3xl group-hover:bg-white/30 transition-all duration-700" />
               <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-all duration-700" />
               
@@ -203,7 +157,7 @@ export default function Home() {
               </p>
               <div className="flex flex-wrap gap-6 justify-center">
                 <Button asChild size="lg" className="bg-primary text-primary-foreground rounded-full px-12 h-16 text-xl shadow-xl hover:scale-105 active:scale-95 transition-all font-bold">
-                  <Link href="/programs">Katalog Program</Link>
+                  <Link href="/booking">Minta Penawaran</Link>
                 </Button>
                 <Button asChild size="lg" variant="outline" className="border-accent-foreground/20 bg-white/10 text-accent-foreground rounded-full px-12 h-16 text-xl hover:bg-white/20 hover:scale-105 active:scale-95 transition-all font-bold">
                   <Link href="/impact">Dampak Lingkungan</Link>

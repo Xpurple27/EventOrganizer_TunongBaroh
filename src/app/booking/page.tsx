@@ -13,9 +13,9 @@ export default function BookingPage() {
       
       <main className="flex-grow py-16 px-4">
         <div className="max-w-4xl mx-auto mb-12 text-center">
-          <h1 className="font-headline text-5xl font-bold text-primary mb-4">Rencanakan Aktivitas Anda</h1>
+          <h1 className="font-headline text-5xl font-bold text-primary mb-4">Minta Penawaran Kegiatan</h1>
           <p className="text-muted-foreground text-lg">
-            Isi formulir untuk pemesanan sekolah, instansi, atau organisasi Anda.
+            Diskusikan kebutuhan sekolah, instansi, atau organisasi Anda tanpa komitmen jadwal.
           </p>
         </div>
 

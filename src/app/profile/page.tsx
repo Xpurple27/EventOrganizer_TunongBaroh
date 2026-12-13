@@ -134,7 +134,7 @@ export default function ProfilePage() {
                 <BrandName size="xl" />
               </div>
               <p className="text-lg md:text-2xl font-light text-primary-foreground/90 leading-relaxed max-w-2xl mx-auto md:mx-0">
-                Dedikasi untuk pengembangan karakter melalui alam dan aksi nyata pelestarian lingkungan di Aceh sejak 2006.
+                Dedikasi untuk pengembangan karakter melalui alam dan aksi nyata pelestarian lingkungan di Aceh.
               </p>
             </div>
           </div>
@@ -167,14 +167,14 @@ export default function ProfilePage() {
                   <ShieldCheck className="h-6 w-6 text-primary shrink-0" />
                   <div>
                     <h4 className="font-bold text-sm">Terpercaya</h4>
-                    <p className="text-xs text-muted-foreground">Mitra strategis DLHK Aceh.</p>
+                    <p className="text-xs text-muted-foreground">Fokus pada pendidikan dan lingkungan.</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3 bg-white p-4 rounded-2xl border border-secondary/50">
                   <Award className="h-6 w-6 text-primary shrink-0" />
                   <div>
                     <h4 className="font-bold text-sm">Profesional</h4>
-                    <p className="text-xs text-muted-foreground">Instruktur bersertifikasi.</p>
+                    <p className="text-xs text-muted-foreground">Perencanaan kegiatan sesuai kebutuhan.</p>
                   </div>
                 </div>
               </div>
@@ -272,8 +272,8 @@ export default function ProfilePage() {
                 <Briefcase className="h-4 w-4" />
                 Track Record
               </div>
-              <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Pengalaman Kami</h2>
-              <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto italic">"Pengalaman adalah guru yang tidak pernah salah."</p>
+              <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Rekam Jejak Anggota Tim</h2>
+              <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto italic">Riwayat pengalaman yang dihimpun dari anggota tim, bukan daftar pelanggan Tunong Baroh. Detail dapat dikonfirmasi saat konsultasi.</p>
             </div>
 
             <Tabs defaultValue="organizer" className="w-full">
@@ -310,7 +310,7 @@ export default function ProfilePage() {
                               <MapPin className="h-3 w-3 text-accent" /> {event.location}
                             </div>
                             <div className="flex items-center gap-1.5 font-medium text-foreground">
-                              <CheckCircle className="h-3 w-3 text-primary" /> {event.client}
+                              <CheckCircle className="h-3 w-3 text-primary" /> {""}
                             </div>
                           </div>
                         </div>
@@ -335,7 +335,7 @@ export default function ProfilePage() {
                               <MapPin className="h-3 w-3 text-accent" /> {event.location}
                             </div>
                             <div className="flex items-center gap-1.5 font-medium text-foreground">
-                              <Users className="h-3 w-3 text-primary" /> {event.client}
+                              <Users className="h-3 w-3 text-primary" /> {""}
                             </div>
                           </div>
                         </div>
@@ -356,7 +356,7 @@ export default function ProfilePage() {
                         <div className="flex-grow space-y-1">
                           <h3 className="text-base md:text-xl font-bold text-primary leading-tight font-headline">{event.title}</h3>
                           <div className="flex items-center gap-1.5 text-[10px] md:text-sm font-medium text-foreground">
-                            <ShieldCheck className="h-3 w-3 text-primary" /> {event.client}
+                            <ShieldCheck className="h-3 w-3 text-primary" /> {""}
                           </div>
                           {event.desc && <p className="text-[10px] md:text-xs italic text-muted-foreground mt-1">{event.desc}</p>}
                         </div>

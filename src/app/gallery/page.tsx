@@ -17,19 +17,10 @@ const galleryCategories = [
 ];
 
 const galleryItems = [
-  { id: 1, imageId: "mangrove-planting", category: "action", title: "Tenda Perkemahan Outdoor" },
-  { id: 2, imageId: "outdoor-training", category: "training", title: "Team Building Outdoor" },
-  { id: 3, imageId: "nature-school", category: "school", title: "Siswa Belajar di Alam" },
-  { id: 4, imageId: "indoor-leadership", category: "training", title: "Workshop Kepemimpinan" },
-  { id: 5, imageId: "outbound-01", category: "training", title: "Keseruan Outbound 01" },
-  { id: 6, imageId: "outbound-02", category: "training", title: "Keseruan Outbound 02" },
-  { id: 7, imageId: "outbound-03", category: "training", title: "Keseruan Outbound 03" },
-  { id: 8, imageId: "gallery-1", category: "action", title: "Kegiatan Penghijauan" },
-  { id: 9, imageId: "gallery-2", category: "training", title: "Tantangan Fisik & Mental" },
-  { id: 10, imageId: "gallery-mangrove-1", category: "action", title: "Konservasi Mangrove" },
-  { id: 11, imageId: "gallery-team-1", category: "training", title: "Diskusi Kelompok" },
-  { id: 12, imageId: "gallery-school-1", category: "school", title: "Observasi Flora" },
-  { id: 13, imageId: "gallery-rehab-1", category: "action", title: "Rehabilitasi Pantai" },
+{ id: 1, imageId: "mangrove-planting", category: "action", title: "Penanaman mangrove di pesisir" },
+{ id: 2, imageId: "outdoor-training", category: "training", title: "Aktivitas kerja sama tim di alam" },
+{ id: 3, imageId: "nature-school", category: "school", title: "Pengenalan penyemaian bibit" },
+{ id: 8, imageId: "gallery-1", category: "action", title: "Praktik kerajinan dan lingkungan" },
 ];
 
 export default function GalleryPage() {
@@ -53,7 +44,7 @@ export default function GalleryPage() {
             </div>
             <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary mb-6">Momen Berharga Kami</h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Kumpulan dokumentasi aksi nyata kami di lapangan, mulai dari pelestarian ekosistem hingga pengembangan kapasitas sumber daya manusia.
+              Referensi visual jenis aktivitas. Asal dokumentasi, peserta, dan tahun kegiatan belum seluruhnya dikonfirmasi; galeri ini bukan daftar proyek klien.
             </p>
           </div>
         </section>
@@ -79,7 +70,7 @@ export default function GalleryPage() {
             </div>
             <div className="flex items-center gap-2 text-muted-foreground text-sm font-medium">
               <Filter className="h-4 w-4" />
-              Menampilkan {filteredItems.length} foto
+              Menampilkan {filteredItems.length} referensi foto
             </div>
           </div>
 
@@ -98,7 +89,7 @@ export default function GalleryPage() {
                     className="object-cover group-hover:scale-110 transition-transform duration-700"
                     data-ai-hint={imgData?.imageHint}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
                     <span className="text-accent text-xs font-bold uppercase tracking-widest mb-2">
                       {galleryCategories.find(c => c.id === item.category)?.name}
                     </span>
@@ -126,7 +117,7 @@ export default function GalleryPage() {
               Bergabunglah dengan program kami berikutnya dan ciptakan momen perubahan bersama Tunong Baroh.
             </p>
             <Button asChild size="lg" className="rounded-full px-10 h-14">
-              <a href="/booking">Rencanakan Sekarang</a>
+              <a href="/booking">Minta Penawaran</a>
             </Button>
           </div>
         </section>

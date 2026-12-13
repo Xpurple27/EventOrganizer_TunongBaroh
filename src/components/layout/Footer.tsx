@@ -23,17 +23,7 @@ export function Footer() {
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
               Pembelajaran eksperiensial dan pelatihan berbasis alam. Membangun pemimpin, melindungi masa depan kita.
             </p>
-            <div className="flex space-x-4">
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-                <Instagram className="h-5 w-5 text-muted-foreground hover:text-primary cursor-pointer" />
-              </a>
-              <a href="https://www.facebook.com/awaluddin.azril" target="_blank" rel="noopener noreferrer">
-                <Facebook className="h-5 w-5 text-muted-foreground hover:text-primary cursor-pointer" />
-              </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
-                <Youtube className="h-5 w-5 text-muted-foreground hover:text-primary cursor-pointer" />
-              </a>
-            </div>
+            
           </div>
 
           <div>
@@ -43,7 +33,7 @@ export function Footer() {
               <li><Link href="/impact" className="text-muted-foreground hover:text-primary">Dampak Lingkungan</Link></li>
               <li><Link href="/profile" className="text-muted-foreground hover:text-primary">Profil Lembaga</Link></li>
               <li><Link href="/gallery" className="text-muted-foreground hover:text-primary">Galeri Kegiatan</Link></li>
-              <li><Link href="/booking" className="text-muted-foreground hover:text-primary">Pesan Sesi</Link></li>
+              <li><Link href="/booking" className="text-muted-foreground hover:text-primary">Minta Penawaran</Link></li>
             </ul>
           </div>
 
@@ -74,7 +64,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2 text-muted-foreground">
                 <Mail className="h-4 w-4 text-primary shrink-0" />
-                <span>halo@tunongbaroh.id</span>
+                <a href="mailto:halo@tunongbaroh.id">halo@tunongbaroh.id</a>
               </li>
             </ul>
           </div>

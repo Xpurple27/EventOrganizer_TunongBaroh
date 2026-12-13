@@ -62,7 +62,7 @@ export function Navbar() {
               </Link>
             ))}
             <Button asChild className="bg-primary text-primary-foreground hover:scale-105 active:scale-95 transition-transform rounded-full px-6">
-              <Link href="/booking">Pesan Sesi</Link>
+              <Link href="/booking">Minta Penawaran</Link>
             </Button>
           </div>
 
@@ -71,7 +71,7 @@ export function Navbar() {
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="text-foreground hover:text-primary transition-colors p-2"
-              aria-label="Toggle menu"
+              aria-label="Buka atau tutup menu" aria-expanded={isOpen}
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -82,7 +82,7 @@ export function Navbar() {
       {/* Mobile Nav */}
       <div className={cn(
         "lg:hidden bg-background border-b overflow-hidden transition-all duration-300 ease-in-out shadow-inner",
-        isOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"
+        isOpen ? "max-h-[500px] opacity-100" : "hidden max-h-0 opacity-0"
       )}>
         <div className="px-4 pt-2 pb-8 space-y-1">
           {navLinks.map((link) => (
@@ -97,7 +97,7 @@ export function Navbar() {
           ))}
           <div className="pt-6">
             <Button asChild className="w-full bg-primary text-primary-foreground rounded-2xl h-14 text-lg font-bold shadow-lg">
-              <Link href="/booking" onClick={() => setIsOpen(false)}>Pesan Sesi Sekarang</Link>
+              <Link href="/booking" onClick={() => setIsOpen(false)}>Minta Penawaran</Link>
             </Button>
           </div>
         </div>

@@ -3,11 +3,12 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://tunongbaroh.fun"),
   title: {
     default: 'tunongBARÔH Outdoor Management | Event Organizer & Outbound Aceh',
     template: '%s | tunongBARÔH'
   },
-  description: 'tunongBARÔH Outdoor Management Training menyediakan pelatihan berbasis alam, program pendidikan sekolah alam, outbound leadership, dan inisiatif lingkungan di Banda Aceh sejak 2006.',
+  description: 'tunongBARÔH Outdoor Management Training menyediakan pelatihan berbasis alam, program pendidikan sekolah alam, outbound leadership, dan inisiatif lingkungan di Banda Aceh.',
   keywords: ['outbound aceh', 'event organizer banda aceh', 'sekolah alam aceh', 'pelatihan leadership aceh', 'penanaman mangrove aceh', 'outdoor management training', 'tunong baroh'],
   authors: [{ name: 'tunongBARÔH Team' }],
   creator: 'tunongBARÔH',
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'tunongBARÔH Outdoor Management | Event Organizer & Outbound Aceh',
     description: 'Solusi pelatihan outdoor, konservasi lingkungan, and pengembangan karakter di Aceh.',
-    url: 'https://tunongbaroh.id',
+    url: 'https://tunongbaroh.fun',
     siteName: 'tunongBARÔH',
     locale: 'id_ID',
     type: 'website',
@@ -41,9 +42,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'google-site-verification-placeholder',
-  },
 };
 
 export default function RootLayout({
@@ -57,7 +55,6 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
-        <link rel="canonical" href="https://tunongbaroh.id" />
       </head>
       <body className="font-body antialiased selection:bg-accent selection:text-accent-foreground">
         {children}
