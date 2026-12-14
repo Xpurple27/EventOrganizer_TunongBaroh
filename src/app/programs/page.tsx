@@ -45,7 +45,7 @@ export default function ProgramsPage() {
           <header className="mb-10 text-center md:text-left">
             <h1 className="font-headline text-3xl md:text-5xl font-bold text-primary mb-4">Katalog Program</h1>
             <p className="text-muted-foreground text-sm md:text-lg max-w-2xl">
-              Temukan program outbound, pendidikan alam, dan lingkungan yang dapat disesuaikan dengan tujuan, jenjang, serta anggaran kelompok Anda. Durasi dan jumlah peserta merupakan acuan awal.
+              Temukan pemateri MPLS, fasilitator LDK, program outbound, pendidikan alam, dan lingkungan yang dapat disesuaikan dengan tujuan, jenjang, serta anggaran kelompok Anda. Durasi dan jumlah peserta merupakan acuan awal.
             </p>
           </header>
 
