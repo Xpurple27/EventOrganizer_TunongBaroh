@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { programs, programPrice } from "@/lib/programs";
+import { ProgramImageLabel } from "@/components/ui/program-image-label";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Trees, School, Building2, Droplet, Search, ClipboardCheck, Users, Info } from "lucide-react";
 import { Input } from "@/components/ui/input";
@@ -44,7 +45,7 @@ export default function ProgramsPage() {
           <header className="mb-10 text-center md:text-left">
             <h1 className="font-headline text-3xl md:text-5xl font-bold text-primary mb-4">Katalog Program</h1>
             <p className="text-muted-foreground text-sm md:text-lg max-w-2xl">
-              Pilih dari berbagai pelatihan lingkungan dan pendidikan alam kami yang dirancang untuk dampak nyata.
+              Temukan program outbound, pendidikan alam, dan lingkungan yang dapat disesuaikan dengan tujuan, jenjang, serta anggaran kelompok Anda. Durasi dan jumlah peserta merupakan acuan awal.
             </p>
           </header>
 
@@ -81,6 +82,7 @@ export default function ProgramsPage() {
                   <Card key={program.id} className="flex flex-col border-none shadow-lg rounded-[2rem] overflow-hidden bg-white hover:shadow-xl transition-shadow">
                     <div className="relative h-48 md:h-56">
                       {img?.imageUrl ? <Image src={img.imageUrl} alt={`Ilustrasi ${program.title}`} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" /> : <div className="h-full bg-secondary/50 flex items-center justify-center text-primary"><Trees className="h-12 w-12" /></div>}
+                      {img?.imageUrl && <ProgramImageLabel/>}
                       <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground text-[10px] font-bold border-none shadow-md px-3">
                         {categories.find(c => c.id === program.category)?.name}
                       </Badge>
@@ -102,7 +104,7 @@ export default function ProgramsPage() {
                     <CardFooter className="pt-4 border-t border-secondary/20 flex flex-wrap justify-between items-center bg-secondary/5 px-6 pb-6">
                       <div className="flex flex-col">
                         <div className="text-base md:text-lg font-bold text-primary">{programPrice(program)}</div>
-                        <span className="text-xs text-muted-foreground">Sesuai kebutuhan kegiatan</span>
+                        <span className="text-xs text-muted-foreground">Rincian biaya melalui konsultasi</span>
                       </div>
                       <div className="flex gap-2">
                         

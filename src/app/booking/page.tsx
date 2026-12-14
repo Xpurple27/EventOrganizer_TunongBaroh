@@ -15,7 +15,7 @@ export default function BookingPage() {
         <div className="max-w-4xl mx-auto mb-12 text-center">
           <h1 className="font-headline text-5xl font-bold text-primary mb-4">Minta Penawaran Kegiatan</h1>
           <p className="text-muted-foreground text-lg">
-            Diskusikan kebutuhan sekolah, instansi, atau organisasi Anda tanpa komitmen jadwal.
+            Ceritakan rencana kegiatan Anda. Belum perlu memiliki tanggal pasti, paket final, atau anggaran yang disetujui.
           </p>
         </div>
 

@@ -6,11 +6,12 @@ import Image from "next/image";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
+import { ProgramImageLabel } from "@/components/ui/program-image-label";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Camera, Layers, Filter } from "lucide-react";
 
 const galleryCategories = [
-  { id: "all", name: "Semua Foto" },
+  { id: "all", name: "Semua Ilustrasi" },
   { id: "action", name: "Aksi Lingkungan" },
   { id: "training", name: "Pelatihan & Leadership" },
   { id: "school", name: "Sekolah Alam" },
@@ -40,11 +41,11 @@ export default function GalleryPage() {
           <div className="max-w-7xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-bold mb-6">
               <Camera className="h-4 w-4" />
-              Galeri Kegiatan
+              Gambaran Aktivitas
             </div>
-            <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary mb-6">Momen Berharga Kami</h1>
+            <h1 className="font-headline text-5xl md:text-6xl font-bold text-primary mb-6">Gambaran Aktivitas & Ilustrasi Program</h1>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Referensi visual jenis aktivitas. Asal dokumentasi, peserta, dan tahun kegiatan belum seluruhnya dikonfirmasi; galeri ini bukan daftar proyek klien.
+              Jelajahi contoh jenis aktivitas yang dapat dirancang bersama Tunong Baroh. Visual di halaman ini termasuk ilustrasi AI dan bukan dokumentasi kegiatan klien.
             </p>
           </div>
         </section>
@@ -70,7 +71,7 @@ export default function GalleryPage() {
             </div>
             <div className="flex items-center gap-2 text-muted-foreground text-sm font-medium">
               <Filter className="h-4 w-4" />
-              Menampilkan {filteredItems.length} referensi foto
+              Menampilkan {filteredItems.length} ilustrasi
             </div>
           </div>
 
@@ -84,17 +85,18 @@ export default function GalleryPage() {
                 >
                   <Image
                     src={imgData?.imageUrl || ""}
-                    alt={item.title}
+                    alt={`Ilustrasi ${item.title}`}
                     fill
                     className="object-cover group-hover:scale-110 transition-transform duration-700"
                     data-ai-hint={imgData?.imageHint}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 pb-16">
                     <span className="text-accent text-xs font-bold uppercase tracking-widest mb-2">
                       {galleryCategories.find(c => c.id === item.category)?.name}
                     </span>
                     <h3 className="text-white text-xl font-headline font-bold">{item.title}</h3>
                   </div>
+                  <ProgramImageLabel/>
                 </div>
               );
             })}
@@ -103,8 +105,8 @@ export default function GalleryPage() {
           {filteredItems.length === 0 && (
             <div className="text-center py-20 border-2 border-dashed border-secondary rounded-3xl">
               <Layers className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
-              <h3 className="text-xl font-bold">Tidak ada foto</h3>
-              <p className="text-muted-foreground">Belum ada foto dalam kategori ini.</p>
+              <h3 className="text-xl font-bold">Belum ada ilustrasi</h3>
+              <p className="text-muted-foreground">Pilih kategori lainnya untuk melihat gambaran aktivitas.</p>
             </div>
           )}
         </section>
@@ -112,9 +114,9 @@ export default function GalleryPage() {
         {/* CTA */}
         <section className="py-20 px-4 bg-secondary/20">
           <div className="max-w-4xl mx-auto text-center bg-white p-12 rounded-[3rem] shadow-sm">
-            <h2 className="font-headline text-3xl font-bold text-primary mb-4">Ingin Menjadi Bagian dari Cerita Ini?</h2>
+            <h2 className="font-headline text-3xl font-bold text-primary mb-4">Rancang aktivitas untuk kelompok Anda</h2>
             <p className="text-muted-foreground mb-8 text-lg">
-              Bergabunglah dengan program kami berikutnya dan ciptakan momen perubahan bersama Tunong Baroh.
+              Diskusikan pilihan aktivitas, jenjang peserta, serta kebutuhan sekolah atau instansi Anda.
             </p>
             <Button asChild size="lg" className="rounded-full px-10 h-14">
               <a href="/booking">Minta Penawaran</a>

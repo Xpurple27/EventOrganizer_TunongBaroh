@@ -166,14 +166,14 @@ export default function ProfilePage() {
                 <div className="flex items-center gap-3 bg-white p-4 rounded-2xl border border-secondary/50">
                   <ShieldCheck className="h-6 w-6 text-primary shrink-0" />
                   <div>
-                    <h4 className="font-bold text-sm">Terpercaya</h4>
+                    <h4 className="font-bold text-sm">Fokus Pendidikan</h4>
                     <p className="text-xs text-muted-foreground">Fokus pada pendidikan dan lingkungan.</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3 bg-white p-4 rounded-2xl border border-secondary/50">
                   <Award className="h-6 w-6 text-primary shrink-0" />
                   <div>
-                    <h4 className="font-bold text-sm">Profesional</h4>
+                    <h4 className="font-bold text-sm">Perencanaan</h4>
                     <p className="text-xs text-muted-foreground">Perencanaan kegiatan sesuai kebutuhan.</p>
                   </div>
                 </div>
@@ -188,7 +188,7 @@ export default function ProfilePage() {
             <div className="text-center mb-16">
               <Users className="h-8 w-8 md:h-10 md:w-10 text-primary mx-auto mb-4" />
               <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Tim Penggerak</h2>
-              <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto">Para profesional berdedikasi tinggi yang menggerakkan perubahan melalui Tunong Baroh.</p>
+              <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto">Kenali anggota tim dan pembagian perannya dalam pengembangan program Tunong Baroh.</p>
             </div>
 
             <Carousel
@@ -273,7 +273,7 @@ export default function ProfilePage() {
                 Track Record
               </div>
               <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary mb-4">Rekam Jejak Anggota Tim</h2>
-              <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto italic">Riwayat pengalaman yang dihimpun dari anggota tim, bukan daftar pelanggan Tunong Baroh. Detail dapat dikonfirmasi saat konsultasi.</p>
+              <p className="text-muted-foreground text-sm md:text-lg max-w-2xl mx-auto italic">Riwayat pengalaman anggota sebelum dan di luar kegiatan Tunong Baroh, bukan daftar pelanggan organisasi. Dokumentasi historis tidak tersedia untuk seluruh kegiatan; detail dapat didiskusikan bersama tim.</p>
             </div>
 
             <Tabs defaultValue="organizer" className="w-full">

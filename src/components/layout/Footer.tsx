@@ -21,7 +21,7 @@ export function Footer() {
               <BrandName size="md" withSubtext />
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed max-w-xs">
-              Pembelajaran eksperiensial dan pelatihan berbasis alam. Membangun pemimpin, melindungi masa depan kita.
+              Outbound, pengembangan karakter, dan pendidikan lingkungan berbasis pengalaman untuk sekolah dan instansi di Aceh.
             </p>
             
           </div>
@@ -32,7 +32,7 @@ export function Footer() {
               <li><Link href="/programs" className="text-muted-foreground hover:text-primary">Semua Program</Link></li>
               <li><Link href="/impact" className="text-muted-foreground hover:text-primary">Dampak Lingkungan</Link></li>
               <li><Link href="/profile" className="text-muted-foreground hover:text-primary">Profil Lembaga</Link></li>
-              <li><Link href="/gallery" className="text-muted-foreground hover:text-primary">Galeri Kegiatan</Link></li>
+              <li><Link href="/gallery" className="text-muted-foreground hover:text-primary">Gambaran Aktivitas</Link></li>
               <li><Link href="/booking" className="text-muted-foreground hover:text-primary">Minta Penawaran</Link></li>
             </ul>
           </div>
@@ -40,10 +40,10 @@ export function Footer() {
           <div>
             <h4 className="font-headline font-bold mb-4">Kategori</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/programs" className="text-muted-foreground hover:text-primary">Pelatihan Outdoor</Link></li>
-              <li><Link href="/programs" className="text-muted-foreground hover:text-primary">Konservasi Alam</Link></li>
-              <li><Link href="/programs" className="text-muted-foreground hover:text-primary">Sekolah Alam</Link></li>
-              <li><Link href="/programs" className="text-muted-foreground hover:text-primary">Penanaman Mangrove</Link></li>
+              <li><Link href="/programs/6" className="text-muted-foreground hover:text-primary">Pelatihan Outdoor</Link></li>
+              <li><Link href="/programs?category=conservation" className="text-muted-foreground hover:text-primary">Konservasi Alam</Link></li>
+              <li><Link href="/programs/9" className="text-muted-foreground hover:text-primary">Sekolah Alam</Link></li>
+              <li><Link href="/programs/4" className="text-muted-foreground hover:text-primary">Penanaman Mangrove</Link></li>
             </ul>
           </div>
 

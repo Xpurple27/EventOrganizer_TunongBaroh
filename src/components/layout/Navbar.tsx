@@ -13,7 +13,7 @@ const navLinks = [
   { name: "Beranda", href: "/" },
   { name: "Program", href: "/programs" },
   { name: "Dampak", href: "/impact" },
-  { name: "Galeri", href: "/gallery" },
+  { name: "Aktivitas", href: "/gallery" },
   { name: "Profil", href: "/profile" },
 ];
 
