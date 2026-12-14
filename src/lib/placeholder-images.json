@@ -21,14 +21,8 @@
     {
       "id": "nature-school",
       "description": "Children learning in a forest environment",
-      "imageUrl": "penyemaianbibit.png",
+      "imageUrl": "/outbound/penyemaianbibit.png",
       "imageHint": "nature school"
-    },
-    {
-      "id": "indoor-leadership",
-      "description": "Leadership workshop in a natural light room",
-      "imageUrl": "https://picsum.photos/seed/workshop/800/600",
-      "imageHint": "indoor workshop"
     },
     {
       "id": "gallery-1",
@@ -39,80 +33,14 @@
     {
       "id": "gallery-2",
       "description": "Climbing activity",
-      "imageUrl": "https://picsum.photos/seed/climb/600/400",
+      "imageUrl": "/outbound/outbound1.png",
       "imageHint": "climbing"
-    },
-    {
-      "id": "gallery-mangrove-1",
-      "description": "Mangrove conservation area",
-      "imageUrl": "https://picsum.photos/seed/mangrove2/800/600",
-      "imageHint": "mangrove forest"
-    },
-    {
-      "id": "gallery-team-1",
-      "description": "Group discussion in forest",
-      "imageUrl": "https://picsum.photos/seed/group1/800/600",
-      "imageHint": "team meeting"
-    },
-    {
-      "id": "gallery-school-1",
-      "description": "Students observing plants",
-      "imageUrl": "https://picsum.photos/seed/student1/800/600",
-      "imageHint": "student learning"
-    },
-    {
-      "id": "gallery-rehab-1",
-      "description": "Coastline rehabilitation",
-      "imageUrl": "https://picsum.photos/seed/beach1/800/600",
-      "imageHint": "coastal rehabilitation"
-    },
-    {
-      "id": "outbound-01",
-      "description": "Kegiatan Outbound Tunong Baroh 1",
-      "imageUrl": "/outbound/outbound-1.jpg",
-      "imageHint": "outbound activity"
-    },
-    {
-      "id": "outbound-02",
-      "description": "Kegiatan Outbound Tunong Baroh 2",
-      "imageUrl": "/outbound/outbound-2.jpg",
-      "imageHint": "team building"
-    },
-    {
-      "id": "outbound-03",
-      "description": "Kegiatan Outbound Tunong Baroh 3",
-      "imageUrl": "/outbound/outbound-3.jpg",
-      "imageHint": "forest game"
     },
     {
       "id": "team-awaludin",
       "description": "Foto Awaludin Azril",
-      "imageUrl": "https://picsum.photos/seed/person1/400/400",
+      "imageUrl": "/profile/kakawal.jpg",
       "imageHint": "professional man"
-    },
-    {
-      "id": "team-dedek",
-      "description": "Foto Dedek Kombi",
-      "imageUrl": "https://picsum.photos/seed/person2/400/400",
-      "imageHint": "leader man"
-    },
-    {
-      "id": "team-wafiq",
-      "description": "Foto Muhammad Wafiq Afansa",
-      "imageUrl": "https://picsum.photos/seed/person3/400/400",
-      "imageHint": "office man"
-    },
-    {
-      "id": "team-azkan",
-      "description": "Foto Azkan Hazim Qaula",
-      "imageUrl": "https://picsum.photos/seed/person4/400/400",
-      "imageHint": "outdoor man"
-    },
-    {
-      "id": "team-himi",
-      "description": "Foto Himi Abdullah",
-      "imageUrl": "https://picsum.photos/seed/person5/400/400",
-      "imageHint": "educator man"
     }
   ]
 }

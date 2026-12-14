@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
@@ -9,6 +9,8 @@ import { Footer } from "@/components/layout/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { programs, programPrice } from "@/lib/programs";
+import { ProgramImageLabel } from "@/components/ui/program-image-label";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Trees, School, Building2, Droplet, Search, ClipboardCheck, Users, Info } from "lucide-react";
 import { Input } from "@/components/ui/input";
@@ -21,19 +23,12 @@ const categories = [
   { id: "education", name: "Pendidikan", icon: School },
 ];
 
-const programs = [
-  { id: "3", title: "Pengelolaan Lingkungan Praktik", category: "env-mgmt", priceRange: "Rp 35rb - 200rb", minPeople: 30, duration: "2 Hari", desc: "Implementasi langsung standar pengelolaan lingkungan sesuai kelompok usia.", image: "gallery-1", isTiered: true },
-  { id: "4", title: "Penanaman Mangrove & Pesisir", category: "conservation", priceRange: "Kemitraan", minPeople: null, duration: "1 Hari", desc: "Program kerja sama khusus dengan organisasi, pemerintah, maupun swasta.", image: "mangrove-planting", isPartnership: true },
-  { id: "5", title: "Penanaman 1000 Pohon", category: "conservation", priceRange: "Kemitraan", minPeople: null, duration: "Fleksibel", desc: "Inisiatif restorasi skala besar melalui kerja sama strategis.", image: "hero-nature", isPartnership: true },
-  { id: "6", title: "Outdoor Leadership", category: "education", priceRange: "Rp 35rb - 200rb", minPeople: 30, duration: "3 Hari", desc: "Kolaborasi tim melalui tantangan fisik dan mental di alam terbuka.", image: "gallery-2", isTiered: true },
-  { id: "7", title: "Pengelolaan Sampah & Daur Ulang", category: "env-mgmt", priceRange: "Rp 35rb - 200rb", minPeople: 30, duration: "1 Hari", desc: "Sistem manajemen limbah hulu ke hilir berbasis praktik.", image: "nature-school", isTiered: true },
-  { id: "9", title: "Program Sekolah Alam (DLHK)", category: "education", priceRange: "Rp 500.000", minPeople: null, duration: "1 Hari", desc: "Edukasi dini bagi generasi muda tentang kelestarian alam Aceh.", image: "gallery-school-1" },
-  { id: "10", title: "Pelatihan Budidaya Lebah", category: "env-mgmt", priceRange: "Rp 3.000.000", minPeople: null, duration: "2 Hari", desc: "Teknik budidaya lebah madu berkelanjutan untuk ekonomi warga.", image: "gallery-school-1" },
-];
+
 
 export default function ProgramsPage() {
   const [activeCategory, setActiveCategory] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
+  useEffect(() => { const category = new URLSearchParams(window.location.search).get("category"); if (categories.some(c => c.id === category)) setActiveCategory(category!); }, []);
 
   const filteredPrograms = programs.filter((p) => {
     const matchesCat = activeCategory === "all" || p.category === activeCategory;
@@ -50,7 +45,7 @@ export default function ProgramsPage() {
           <header className="mb-10 text-center md:text-left">
             <h1 className="font-headline text-3xl md:text-5xl font-bold text-primary mb-4">Katalog Program</h1>
             <p className="text-muted-foreground text-sm md:text-lg max-w-2xl">
-              Pilih dari berbagai pelatihan lingkungan dan pendidikan alam kami yang dirancang untuk dampak nyata.
+              Temukan program outbound, pendidikan alam, dan lingkungan yang dapat disesuaikan dengan tujuan, jenjang, serta anggaran kelompok Anda. Durasi dan jumlah peserta merupakan acuan awal.
             </p>
           </header>
 
@@ -58,7 +53,7 @@ export default function ProgramsPage() {
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground h-4 w-4" />
               <Input
-                placeholder="Cari program..."
+                aria-label="Cari program" placeholder="Cari program..."
                 className="pl-10 h-12 bg-white rounded-2xl border-secondary"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -70,7 +65,7 @@ export default function ProgramsPage() {
                 <Button
                   key={cat.id}
                   variant={activeCategory === cat.id ? "default" : "outline"}
-                  onClick={() => setActiveCategory(cat.id)}
+                  aria-pressed={activeCategory === cat.id} onClick={() => setActiveCategory(cat.id)}
                   className={`rounded-full px-5 h-10 shrink-0 text-xs font-bold ${activeCategory === cat.id ? 'bg-primary text-white' : 'border-secondary bg-white'}`}
                 >
                   {cat.name}
@@ -86,12 +81,8 @@ export default function ProgramsPage() {
                 return (
                   <Card key={program.id} className="flex flex-col border-none shadow-lg rounded-[2rem] overflow-hidden bg-white hover:shadow-xl transition-shadow">
                     <div className="relative h-48 md:h-56">
-                      <Image
-                        src={img?.imageUrl || ""}
-                        alt={program.title}
-                        fill
-                        className="object-cover"
-                      />
+                      {img?.imageUrl ? <Image src={img.imageUrl} alt={`Ilustrasi ${program.title}`} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" /> : <div className="h-full bg-secondary/50 flex items-center justify-center text-primary"><Trees className="h-12 w-12" /></div>}
+                      {img?.imageUrl && <ProgramImageLabel/>}
                       <Badge className="absolute top-4 right-4 bg-accent text-accent-foreground text-[10px] font-bold border-none shadow-md px-3">
                         {categories.find(c => c.id === program.category)?.name}
                       </Badge>
@@ -106,37 +97,19 @@ export default function ProgramsPage() {
                       </div>
                     </CardHeader>
                     <CardContent className="flex-grow px-6 pb-4">
-                      <p className="text-muted-foreground text-xs md:text-sm line-clamp-3 leading-relaxed">
+                      <p className="text-muted-foreground text-sm md:text-base line-clamp-3 leading-relaxed">
                         {program.desc}
                       </p>
                     </CardContent>
                     <CardFooter className="pt-4 border-t border-secondary/20 flex flex-wrap justify-between items-center bg-secondary/5 px-6 pb-6">
                       <div className="flex flex-col">
-                        <div className="text-base md:text-lg font-bold text-primary">{program.priceRange}</div>
-                        {!program.isPartnership && <span className="text-[9px] text-muted-foreground">per orang</span>}
+                        <div className="text-base md:text-lg font-bold text-primary">{programPrice(program)}</div>
+                        <span className="text-xs text-muted-foreground">Rincian biaya melalui konsultasi</span>
                       </div>
                       <div className="flex gap-2">
-                        {program.isTiered && (
-                          <TooltipProvider>
-                            <Tooltip>
-                              <TooltipTrigger asChild>
-                                <Button variant="ghost" size="icon" className="h-8 w-8 text-primary rounded-full hover:bg-primary/10">
-                                  <Info className="h-4 w-4" />
-                                </Button>
-                              </TooltipTrigger>
-                              <TooltipContent className="bg-white p-4 rounded-xl shadow-xl border-secondary">
-                                <p className="font-bold text-xs mb-2">Biaya Berjenjang:</p>
-                                <ul className="text-[10px] space-y-1">
-                                  <li>SD: Rp 35rb | SMP: Rp 50rb</li>
-                                  <li>SMA: Rp 70rb | Mhs: Rp 150rb</li>
-                                  <li>Dewasa: Rp 200rb</li>
-                                </ul>
-                              </TooltipContent>
-                            </Tooltip>
-                          </TooltipProvider>
-                        )}
+                        
                         <Button asChild size="sm" className="rounded-xl px-5 h-10 font-bold shadow-md">
-                          <Link href={`/booking?program=${program.id}`}>Pesan</Link>
+                          <Link href={`/programs/${program.id}`}>Lihat Detail</Link>
                         </Button>
                       </div>
                     </CardFooter>
