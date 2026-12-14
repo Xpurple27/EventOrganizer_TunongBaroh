@@ -1,11 +1,12 @@
 
 import { MetadataRoute } from 'next'
+import { programs } from '@/lib/programs'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://tunongbaroh.fun'
   
   return [
-    ...["3","4","5","6","7","9","10"].map(id => ({url: `${baseUrl}/programs/${id}`, priority: 0.7})),
+    ...programs.map(({ id }) => ({ url: `${baseUrl}/programs/${id}`, priority: 0.7 })),
     {
       url: baseUrl,
       lastModified: new Date(),

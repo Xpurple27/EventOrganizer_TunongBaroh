@@ -9,6 +9,8 @@ import { ProgramImageLabel } from "@/components/ui/program-image-label";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { programs, inquiryUrl } from "@/lib/programs";
 const details: Record<string,{audience:string;goals:string[];agenda:string[]}> = {
+"ldk-osis-pramuka": {audience:"Pengurus OSIS, anggota Pramuka, dan guru pembina",goals:["Melatih kepemimpinan, komunikasi, dan pembagian peran","Menyusun satu rencana kerja yang dapat ditindaklanjuti pengurus"],agenda:["Pengenalan peran dan tanggung jawab","Latihan mengambil keputusan dan membagi tugas dalam kelompok","Refleksi dan penyusunan rencana kerja pengurus"]},
+"pemateri-mpls": {audience:"Murid baru dan guru pendamping",goals:["Membantu murid baru saling mengenal dan merasa diterima","Berlatih berkomunikasi dan bekerja sama dalam kelompok"],agenda:["Perkenalan dengan aktivitas ringan","Tantangan kelompok sesuai usia dengan pendampingan guru","Refleksi singkat dan kesepakatan cara saling mendukung di sekolah"]},
 "3": {audience:"Sekolah, komunitas, dan instansi",goals:["Memahami prinsip pengelolaan lingkungan","Mengenali langkah praktik di lingkungan sendiri"],agenda:["Pengenalan dan diskusi","Praktik kelompok","Refleksi dan rencana aksi"]},
 "4": {audience:"Sekolah, komunitas, perusahaan, dan instansi",goals:["Mengenal ekosistem pesisir","Merancang kegiatan rehabilitasi yang sesuai kondisi lokasi"],agenda:["Orientasi lokasi dan keselamatan","Pengenalan bibit serta praktik sesuai kondisi","Evaluasi dan diskusi tindak lanjut"]},
 "5": {audience:"Instansi, perusahaan, dan komunitas",goals:["Menyusun rencana restorasi","Mengidentifikasi kebutuhan lokasi dan pemeliharaan"],agenda:["Survei kebutuhan","Perencanaan kegiatan","Penanaman dan evaluasi sesuai kesepakatan"]},
